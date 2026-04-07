@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SiteWeb — Websites That Take Over The Market</title>
+    <meta name="description" content="Custom-built digital experiences that convert visitors into customers. Premium web design & redesign services by SiteWeb.">
+    <meta name="keywords" content="web design, website redesign, custom websites, UI/UX, web development">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/design-system.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-icon">◆</span>
+                <span class="nav__logo-text">SiteWeb</span>
+            </a>
+            <div class="nav__links" id="navLinks">
+                <a href="#work" class="nav__link">Work</a>
+                <a href="#services" class="nav__link">Services</a>
+                <a href="#process" class="nav__link">Process</a>
+                <a href="#testimonials" class="nav__link">Testimonials</a>
+            </div>
+            <div class="nav__actions">
+                <button class="nav__theme-toggle" id="darkModeToggle" aria-label="Toggle dark/light mode">
+                    <div class="eclipse-toggle">
+                        <div class="eclipse-toggle__sun"></div>
+                        <div class="eclipse-toggle__moon"></div>
+                    </div>
+                </button>
+                <a href="#contact" class="btn btn--primary btn--sm nav__cta">Start the Transformation</a>
+                <button class="nav__mobile-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero" data-theme="cyberpunk">
+        <div class="hero__bg">
+            <div class="hero__grid"></div>
+            <div class="hero__gradient-orb hero__gradient-orb--1"></div>
+            <div class="hero__gradient-orb hero__gradient-orb--2"></div>
+        </div>
+
+        <div class="hero__content">
+            <div class="hero__badge">
+                <span class="hero__badge-dot"></span>
+                <span>Available for new projects</span>
+            </div>
+
+            <h1 class="hero__title">
+                Websites that don't just take up space —
+                <span class="hero__title-accent">they take over the market.</span>
+            </h1>
+
+            <p class="hero__subtitle">
+                Custom-built digital experiences that convert visitors into customers.
+                No templates. No shortcuts. Every pixel is intentional.
+            </p>
+
+            <div class="hero__cta-group">
+                <a href="#contact" class="btn btn--primary btn--lg">
+                    <span>Start the Transformation</span>
+                    <svg class="btn__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#work" class="btn btn--ghost btn--lg">View My Work</a>
+            </div>
+
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="50">0</span><span class="hero__stat-suffix">+</span>
+                    <span class="hero__stat-label">Projects Delivered</span>
+                </div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="98">0</span><span class="hero__stat-suffix">%</span>
+                    <span class="hero__stat-label">Client Satisfaction</span>
+                </div>
+                <div class="hero__stat-divider"></div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="3">0</span><span class="hero__stat-suffix">s</span>
+                    <span class="hero__stat-label">Avg. Load Time</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Theme Switcher -->
+        <div class="hero__theme-switcher">
+            <span class="hero__theme-label">Experience a different vibe:</span>
+            <div class="theme-rail">
+                <div class="theme-rail__track">
+                    <div class="theme-rail__indicator" id="themeIndicator"></div>
+                </div>
+                <button class="theme-rail__option" data-theme="minimalist">
+                    <span class="theme-rail__icon">○</span>
+                    <span class="theme-rail__name">Minimalist</span>
+                </button>
+                <button class="theme-rail__option active" data-theme="cyberpunk">
+                    <span class="theme-rail__icon">◈</span>
+                    <span class="theme-rail__name">Cyberpunk</span>
+                </button>
+                <button class="theme-rail__option" data-theme="editorial">
+                    <span class="theme-rail__icon">◇</span>
+                    <span class="theme-rail__name">Editorial</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-header__tag">Services</span>
+                <h2 class="section-header__title">What I Build</h2>
+                <p class="section-header__subtitle">I don't use templates. Every pixel is intentional.</p>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card bento-card--lg" data-animate="fade-up" data-delay="0">
+                    <div class="bento-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="4" y="6" width="32" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 12H36" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="8" cy="9" r="1.5" fill="currentColor"/><circle cx="13" cy="9" r="1.5" fill="currentColor"/><circle cx="18" cy="9" r="1.5" fill="currentColor"/>
+                            <path d="M12 34H28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M20 30V34" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="bento-card__title">Custom Websites</h3>
+                    <p class="bento-card__desc">Built from scratch with clean code and pixel-perfect design. No page builders, no compromises — just fast, beautiful, conversion-focused sites.</p>
+                    <div class="bento-card__glow"></div>
+                </div>
+
+                <div class="bento-card bento-card--md" data-animate="fade-up" data-delay="100">
+                    <div class="bento-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 20L18 10L28 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 30L22 20L32 30" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="bento-card__title">Redesigns &amp; Rebuilds</h3>
+                    <p class="bento-card__desc">Transform your outdated site into a modern powerhouse. Same brand, elevated experience.</p>
+                    <div class="bento-card__glow"></div>
+                </div>
+
+                <div class="bento-card bento-card--md" data-animate="fade-up" data-delay="200">
+                    <div class="bento-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 6L20 34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M10 16L20 6L30 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="bento-card__title">Performance Optimization</h3>
+                    <p class="bento-card__desc">Slow sites lose customers. I optimize every asset, every request, every render path.</p>
+                    <div class="bento-card__speedometer">
+                        <svg viewBox="0 0 120 70" class="speedometer">
+                            <path d="M10 60 A50 50 0 0 1 110 60" fill="none" stroke="var(--text-muted)" stroke-width="6" stroke-linecap="round" opacity="0.2"/>
+                            <path d="M10 60 A50 50 0 0 1 110 60" fill="none" stroke="url(#speedGradient)" stroke-width="6" stroke-linecap="round" class="speedometer__fill"/>
+                            <defs><linearGradient id="speedGradient" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="hsl(170,80%,50%)"/><stop offset="100%" stop-color="hsl(270,100%,65%)"/></linearGradient></defs>
+                            <text x="60" y="55" text-anchor="middle" fill="var(--text-primary)" font-size="20" font-weight="700" font-family="Outfit">100</text>
+                        </svg>
+                    </div>
+                    <div class="bento-card__glow"></div>
+                </div>
+
+                <div class="bento-card bento-card--sm" data-animate="fade-up" data-delay="300">
+                    <div class="bento-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="11" y="6" width="18" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M17 30H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="bento-card__title">Responsive Design</h3>
+                    <p class="bento-card__desc">Flawless on every screen, every device.</p>
+                    <div class="bento-card__glow"></div>
+                </div>
+
+                <div class="bento-card bento-card--sm" data-animate="fade-up" data-delay="400">
+                    <div class="bento-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <polyline points="8,28 16,16 22,22 32,10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="32" cy="10" r="3" fill="hsl(270,100%,65%)"/>
+                        </svg>
+                    </div>
+                    <h3 class="bento-card__title">SEO &amp; Analytics</h3>
+                    <p class="bento-card__desc">Built to rank, tracked to grow.</p>
+                    <div class="bento-card__glow"></div>
+                </div>
+
+                <div class="bento-card bento-card--sm" data-animate="fade-up" data-delay="500">
+                    <div class="bento-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="bento-card__title">Ongoing Support</h3>
+                    <p class="bento-card__desc">Launch is just the beginning. I'm here for the long haul.</p>
+                    <div class="bento-card__glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="work">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-header__tag">Portfolio</span>
+                <h2 class="section-header__title">The Proof</h2>
+                <p class="section-header__subtitle">Selected projects that speak louder than promises.</p>
+            </div>
+        </div>
+        <div class="portfolio__scroll-container">
+            <div class="portfolio__track" id="portfolioTrack">
+                <article class="project-card" data-animate="fade-up">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, hsl(270,60%,30%), hsl(320,60%,40%));">
+                        <div class="project-card__overlay"><span class="project-card__view">View Project →</span></div>
+                        <div class="project-card__placeholder">THIS IS A PLACEHOLDER</div>
+                    </div>
+                    <div class="project-card__info"><span class="project-card__category">E-Commerce</span><h3 class="project-card__title">Luxe Aura</h3><p class="project-card__tagline">Luxury fashion, elevated digitally.</p></div>
+                </article>
+                <article class="project-card" data-animate="fade-up">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, hsl(200,80%,20%), hsl(170,80%,35%));">
+                        <div class="project-card__overlay"><span class="project-card__view">View Project →</span></div>
+                        <div class="project-card__placeholder">THIS IS A PLACEHOLDER</div>
+                    </div>
+                    <div class="project-card__info"><span class="project-card__category">Fintech</span><h3 class="project-card__title">CryptoVault</h3><p class="project-card__tagline">Secure trading, intuitive interface.</p></div>
+                </article>
+                <article class="project-card" data-animate="fade-up">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, hsl(140,50%,25%), hsl(80,60%,45%));">
+                        <div class="project-card__overlay"><span class="project-card__view">View Project →</span></div>
+                        <div class="project-card__placeholder">THIS IS A PLACEHOLDER</div>
+                    </div>
+                    <div class="project-card__info"><span class="project-card__category">Food &amp; Delivery</span><h3 class="project-card__title">Verdant</h3><p class="project-card__tagline">Organic food, straight to your door.</p></div>
+                </article>
+                <article class="project-card" data-animate="fade-up">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, hsl(15,80%,40%), hsl(40,90%,55%));">
+                        <div class="project-card__overlay"><span class="project-card__view">View Project →</span></div>
+                        <div class="project-card__placeholder">THIS IS A PLACEHOLDER</div>
+                    </div>
+                    <div class="project-card__info"><span class="project-card__category">Health &amp; Fitness</span><h3 class="project-card__title">Pulse Fitness</h3><p class="project-card__tagline">Train smarter, track everything.</p></div>
+                </article>
+                <article class="project-card" data-animate="fade-up">
+                    <div class="project-card__image" style="background: linear-gradient(135deg, hsl(30,40%,20%), hsl(45,50%,40%));">
+                        <div class="project-card__overlay"><span class="project-card__view">View Project →</span></div>
+                        <div class="project-card__placeholder">THIS IS A PLACEHOLDER</div>
+                    </div>
+                    <div class="project-card__info"><span class="project-card__category">Food &amp; Beverage</span><h3 class="project-card__title">Artisan Brew</h3><p class="project-card__tagline">Craft stories in every sip.</p></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-header__tag">Process</span>
+                <h2 class="section-header__title">How It's Built</h2>
+                <p class="section-header__subtitle">From blank canvas to market-ready — watch how it's done.</p>
+            </div>
+            <div class="process__timeline">
+                <div class="process__line"><div class="process__line-fill" id="processLineFill"></div></div>
+
+                <div class="process__step" data-animate="fade-up" data-step="1">
+                    <div class="process__step-marker"><span>01</span></div>
+                    <div class="process__step-content">
+                        <h3 class="process__step-title">Discovery</h3>
+                        <p class="process__step-desc">Deep dive into your brand, audience, and goals. We map out the user journey, define the information architecture, and create wireframes that form the strategic foundation.</p>
+                    </div>
+                    <div class="process__step-visual">
+                        <div class="wireframe-mock">
+                            <div class="wireframe-mock__header"></div>
+                            <div class="wireframe-mock__hero"></div>
+                            <div class="wireframe-mock__grid"><div></div><div></div><div></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process__step" data-animate="fade-up" data-step="2">
+                    <div class="process__step-marker"><span>02</span></div>
+                    <div class="process__step-content">
+                        <h3 class="process__step-title">Design</h3>
+                        <p class="process__step-desc">High-fidelity mockups with your color palette, typography, and brand personality baked in. You see exactly what your users will see — before a single line of code is written.</p>
+                    </div>
+                    <div class="process__step-visual">
+                        <div class="design-mock">
+                            <div class="design-mock__header"></div>
+                            <div class="design-mock__hero"><div class="design-mock__text"></div><div class="design-mock__btn"></div></div>
+                            <div class="design-mock__grid"><div></div><div></div><div></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process__step" data-animate="fade-up" data-step="3">
+                    <div class="process__step-marker"><span>03</span></div>
+                    <div class="process__step-content">
+                        <h3 class="process__step-title">Development</h3>
+                        <p class="process__step-desc">Clean, semantic code meets pixel-perfect execution. Every interaction is smooth, every page loads fast, and every element works flawlessly across devices.</p>
+                    </div>
+                    <div class="process__step-visual">
+                        <div class="code-mock">
+                            <div class="code-mock__line"><span class="code-kw">const</span> <span class="code-var">site</span> = <span class="code-fn">buildFrom</span>(<span class="code-str">'scratch'</span>);</div>
+                            <div class="code-mock__line"><span class="code-var">site</span>.<span class="code-fn">optimize</span>({ <span class="code-prop">speed</span>: <span class="code-str">'blazing'</span> });</div>
+                            <div class="code-mock__line"><span class="code-var">site</span>.<span class="code-fn">deploy</span>();</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process__step" data-animate="fade-up" data-step="4">
+                    <div class="process__step-marker"><span>04</span></div>
+                    <div class="process__step-content">
+                        <h3 class="process__step-title">Launch</h3>
+                        <p class="process__step-desc">After rigorous testing and your final sign-off, we go live. But launch isn't the end — it's the beginning of growth. Ongoing support and optimization keep you ahead.</p>
+                    </div>
+                    <div class="process__step-visual">
+                        <div class="launch-mock">
+                            <div class="launch-mock__rocket">🚀</div>
+                            <div class="launch-mock__trail"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-header__tag">Testimonials</span>
+                <h2 class="section-header__title">What They Say</h2>
+                <p class="section-header__subtitle">Don't take my word for it — hear from the clients.</p>
+            </div>
+            <div class="testimonial-carousel" id="testimonialCarousel">
+                <div class="testimonial-carousel__track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <blockquote class="testimonial-card__quote">"THIS IS A PLACEHOLDER"</blockquote>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">LA</div>
+                            <div><div class="testimonial-card__name">THIS IS A PLACEHOLDER</div><div class="testimonial-card__role">THIS IS A PLACEHOLDER</div></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <blockquote class="testimonial-card__quote">"THIS IS A PLACEHOLDER"</blockquote>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">CV</div>
+                            <div><div class="testimonial-card__name">THIS IS A PLACEHOLDER</div><div class="testimonial-card__role">THIS IS A PLACEHOLDER</div></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <blockquote class="testimonial-card__quote">"THIS IS A PLACEHOLDER"</blockquote>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">PF</div>
+                            <div><div class="testimonial-card__name">THIS IS A PLACEHOLDER</div><div class="testimonial-card__role">THIS IS A PLACEHOLDER</div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-carousel__controls">
+                    <button class="testimonial-carousel__btn testimonial-carousel__btn--prev" id="testimonialPrev" aria-label="Previous testimonial">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M13 4L7 10L13 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="testimonial-carousel__dots" id="testimonialDots">
+                        <button class="testimonial-carousel__dot active" data-index="0"></button>
+                        <button class="testimonial-carousel__dot" data-index="1"></button>
+                        <button class="testimonial-carousel__dot" data-index="2"></button>
+                    </div>
+                    <button class="testimonial-carousel__btn testimonial-carousel__btn--next" id="testimonialNext" aria-label="Next testimonial">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="cta-section__bg">
+            <div class="cta-section__orb cta-section__orb--1"></div>
+            <div class="cta-section__orb cta-section__orb--2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-section__content" data-animate="fade-up">
+                <h2 class="cta-section__title">Ready to Transform Your Digital Presence?</h2>
+                <p class="cta-section__subtitle">Let's build something your competitors will envy.</p>
+                <a href="mailto:SiteWeb-Contact@gmail.com" class="btn btn--primary btn--xl magnetic-btn" id="ctaButton">
+                    <span>Claim Your Digital Real Estate</span>
+                    <svg class="btn__arrow" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <p class="cta-section__email">or email directly: <a href="mailto:SiteWeb-Contact@gmail.com">SiteWeb-Contact@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo"><span class="nav__logo-icon">◆</span><span>SiteWeb</span></a>
+                    <p class="footer__tagline">Built with ☕ and raw code.</p>
+                </div>
+                <div class="footer__links">
+                    <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a>
+                </div>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+                    <a href="#" class="footer__social-link" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                    <a href="#" class="footer__social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer__bottom"><p>&copy; 2026 SiteWeb. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/cursor.js"></script>
+    <script src="js/theme-engine.js"></script>
+    <script src="js/scroll-engine.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

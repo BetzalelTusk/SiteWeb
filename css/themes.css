@@ -1,0 +1,329 @@
+/* ========================================
+   THEMES — Hero-only Theme Variants
+   Minimalist, Cyberpunk, Editorial
+   ======================================== */
+
+/* ---- CYBERPUNK (Default) ---- */
+.hero[data-theme="cyberpunk"] {
+    background: hsl(240, 30%, 5%);
+    color: hsl(180, 100%, 85%);
+}
+
+.hero[data-theme="cyberpunk"] .hero__grid {
+    background-image:
+        linear-gradient(hsla(180, 100%, 50%, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, hsla(180, 100%, 50%, 0.06) 1px, transparent 1px);
+    animation: gridPulse 4s ease-in-out infinite;
+}
+
+.hero[data-theme="cyberpunk"] .hero__gradient-orb--1 {
+    background: hsla(300, 100%, 50%, 0.25);
+}
+
+.hero[data-theme="cyberpunk"] .hero__gradient-orb--2 {
+    background: hsla(180, 100%, 50%, 0.2);
+}
+
+.hero[data-theme="cyberpunk"]::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        hsla(180, 100%, 50%, 0.015) 2px,
+        hsla(180, 100%, 50%, 0.015) 4px
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero[data-theme="cyberpunk"] .hero__title {
+    font-family: var(--font-heading);
+    text-shadow: 0 0 40px hsla(180, 100%, 50%, 0.15);
+}
+
+.hero[data-theme="cyberpunk"] .hero__title-accent {
+    background: linear-gradient(135deg, hsl(180, 100%, 60%), hsl(300, 100%, 65%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero[data-theme="cyberpunk"] .hero__subtitle {
+    color: hsla(180, 50%, 70%, 0.8);
+}
+
+.hero[data-theme="cyberpunk"] .hero__badge {
+    color: hsl(180, 100%, 60%);
+    background: hsla(180, 100%, 50%, 0.1);
+    border-color: hsla(180, 100%, 50%, 0.25);
+}
+
+.hero[data-theme="cyberpunk"] .hero__badge-dot {
+    background: hsl(180, 100%, 60%);
+}
+
+.hero[data-theme="cyberpunk"] .btn--primary {
+    background: linear-gradient(135deg, hsl(300, 100%, 55%), hsl(180, 100%, 45%));
+    box-shadow: 0 4px 25px hsla(300, 100%, 55%, 0.35);
+}
+
+.hero[data-theme="cyberpunk"] .btn--ghost {
+    border-color: hsla(180, 100%, 50%, 0.3);
+    color: hsl(180, 100%, 70%);
+}
+
+.hero[data-theme="cyberpunk"] .btn--ghost:hover {
+    border-color: hsl(180, 100%, 50%);
+    background: hsla(180, 100%, 50%, 0.1);
+}
+
+.hero[data-theme="cyberpunk"] .hero__stat-number,
+.hero[data-theme="cyberpunk"] .hero__stat-suffix {
+    background: linear-gradient(135deg, hsl(180, 100%, 60%), hsl(300, 100%, 65%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero[data-theme="cyberpunk"] .hero__stat-label {
+    color: hsla(180, 50%, 60%, 0.6);
+}
+
+.hero[data-theme="cyberpunk"] .hero__stat-divider {
+    background: hsla(180, 100%, 50%, 0.2);
+}
+
+.hero[data-theme="cyberpunk"] .hero__theme-label {
+    color: hsla(180, 50%, 60%, 0.6);
+}
+
+.hero[data-theme="cyberpunk"] .theme-rail {
+    background: hsla(240, 30%, 10%, 0.8);
+    border-color: hsla(180, 100%, 50%, 0.2);
+}
+
+.hero[data-theme="cyberpunk"] .theme-rail__option.active {
+    color: hsl(180, 100%, 70%);
+}
+
+.hero[data-theme="cyberpunk"] .theme-rail__indicator {
+    background: linear-gradient(135deg, hsl(300, 100%, 55%), hsl(180, 100%, 45%));
+}
+
+/* ---- MINIMALIST ---- */
+.hero[data-theme="minimalist"] {
+    background: hsl(0, 0%, 98%);
+    color: hsl(0, 0%, 12%);
+}
+
+.hero[data-theme="minimalist"] .hero__grid {
+    opacity: 0;
+}
+
+.hero[data-theme="minimalist"]::after {
+    display: none;
+}
+
+.hero[data-theme="minimalist"] .hero__gradient-orb--1 {
+    background: hsla(220, 30%, 70%, 0.15);
+}
+
+.hero[data-theme="minimalist"] .hero__gradient-orb--2 {
+    background: hsla(220, 20%, 80%, 0.1);
+}
+
+.hero[data-theme="minimalist"] .hero__title {
+    font-family: var(--font-body);
+    font-weight: 300;
+    letter-spacing: -0.03em;
+    color: hsl(0, 0%, 12%);
+    text-shadow: none;
+}
+
+.hero[data-theme="minimalist"] .hero__title-accent {
+    background: none;
+    -webkit-text-fill-color: hsl(220, 15%, 35%);
+    font-weight: 600;
+}
+
+.hero[data-theme="minimalist"] .hero__subtitle {
+    color: hsl(0, 0%, 50%);
+    font-weight: 300;
+}
+
+.hero[data-theme="minimalist"] .hero__badge {
+    color: hsl(220, 15%, 45%);
+    background: hsla(220, 15%, 45%, 0.06);
+    border-color: hsla(220, 15%, 45%, 0.15);
+}
+
+.hero[data-theme="minimalist"] .hero__badge-dot {
+    background: hsl(220, 15%, 45%);
+}
+
+.hero[data-theme="minimalist"] .btn--primary {
+    background: hsl(0, 0%, 10%);
+    box-shadow: 0 2px 12px hsla(0, 0%, 0%, 0.12);
+}
+
+.hero[data-theme="minimalist"] .btn--primary::before {
+    background: hsl(0, 0%, 25%);
+}
+
+.hero[data-theme="minimalist"] .btn--ghost {
+    border-color: hsl(0, 0%, 80%);
+    color: hsl(0, 0%, 25%);
+}
+
+.hero[data-theme="minimalist"] .btn--ghost:hover {
+    border-color: hsl(0, 0%, 10%);
+    background: hsla(0, 0%, 0%, 0.04);
+}
+
+.hero[data-theme="minimalist"] .hero__stat-number,
+.hero[data-theme="minimalist"] .hero__stat-suffix {
+    background: none;
+    -webkit-text-fill-color: hsl(0, 0%, 10%);
+}
+
+.hero[data-theme="minimalist"] .hero__stat-label {
+    color: hsl(0, 0%, 55%);
+}
+
+.hero[data-theme="minimalist"] .hero__stat-divider {
+    background: hsl(0, 0%, 85%);
+}
+
+.hero[data-theme="minimalist"] .hero__theme-label {
+    color: hsl(0, 0%, 55%);
+}
+
+.hero[data-theme="minimalist"] .theme-rail {
+    background: hsla(0, 0%, 94%, 0.9);
+    border-color: hsl(0, 0%, 85%);
+}
+
+.hero[data-theme="minimalist"] .theme-rail__option.active {
+    color: hsl(0, 0%, 10%);
+}
+
+.hero[data-theme="minimalist"] .theme-rail__indicator {
+    background: hsl(0, 0%, 10%);
+    opacity: 0.1;
+}
+
+/* ---- EDITORIAL ---- */
+.hero[data-theme="editorial"] {
+    background: hsl(35, 30%, 94%);
+    color: hsl(20, 30%, 18%);
+}
+
+.hero[data-theme="editorial"] .hero__grid {
+    opacity: 0;
+}
+
+.hero[data-theme="editorial"]::after {
+    display: none;
+}
+
+.hero[data-theme="editorial"] .hero__gradient-orb--1 {
+    background: hsla(15, 60%, 50%, 0.12);
+}
+
+.hero[data-theme="editorial"] .hero__gradient-orb--2 {
+    background: hsla(40, 50%, 50%, 0.08);
+}
+
+.hero[data-theme="editorial"] .hero__title {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: hsl(20, 30%, 18%);
+    text-shadow: none;
+}
+
+.hero[data-theme="editorial"] .hero__title-accent {
+    background: linear-gradient(135deg, hsl(15, 70%, 45%), hsl(40, 80%, 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero[data-theme="editorial"] .hero__subtitle {
+    color: hsl(20, 15%, 45%);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+}
+
+.hero[data-theme="editorial"] .hero__badge {
+    color: hsl(15, 60%, 45%);
+    background: hsla(15, 60%, 45%, 0.08);
+    border-color: hsla(15, 60%, 45%, 0.2);
+    font-family: var(--font-serif);
+    font-style: italic;
+}
+
+.hero[data-theme="editorial"] .hero__badge-dot {
+    background: hsl(15, 60%, 45%);
+}
+
+.hero[data-theme="editorial"] .btn--primary {
+    background: linear-gradient(135deg, hsl(15, 70%, 40%), hsl(35, 80%, 50%));
+    box-shadow: 0 4px 20px hsla(15, 60%, 40%, 0.3);
+}
+
+.hero[data-theme="editorial"] .btn--primary::before {
+    background: linear-gradient(135deg, hsl(35, 80%, 50%), hsl(15, 70%, 40%));
+}
+
+.hero[data-theme="editorial"] .btn--ghost {
+    border-color: hsla(20, 20%, 50%, 0.3);
+    color: hsl(20, 30%, 30%);
+}
+
+.hero[data-theme="editorial"] .btn--ghost:hover {
+    border-color: hsl(15, 60%, 45%);
+    background: hsla(15, 60%, 45%, 0.06);
+}
+
+.hero[data-theme="editorial"] .hero__stat-number,
+.hero[data-theme="editorial"] .hero__stat-suffix {
+    background: linear-gradient(135deg, hsl(15, 70%, 45%), hsl(40, 80%, 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero[data-theme="editorial"] .hero__stat-label {
+    color: hsla(20, 15%, 45%, 0.7);
+    font-family: var(--font-serif);
+    font-style: italic;
+}
+
+.hero[data-theme="editorial"] .hero__stat-divider {
+    background: hsla(20, 20%, 50%, 0.2);
+}
+
+.hero[data-theme="editorial"] .hero__theme-label {
+    color: hsla(20, 15%, 45%, 0.6);
+    font-family: var(--font-serif);
+    font-style: italic;
+}
+
+.hero[data-theme="editorial"] .theme-rail {
+    background: hsla(35, 30%, 90%, 0.9);
+    border-color: hsla(20, 20%, 60%, 0.25);
+}
+
+.hero[data-theme="editorial"] .theme-rail__option.active {
+    color: hsl(20, 30%, 18%);
+}
+
+.hero[data-theme="editorial"] .theme-rail__indicator {
+    background: linear-gradient(135deg, hsl(15, 70%, 45%), hsl(40, 80%, 50%));
+    opacity: 0.15;
+}
